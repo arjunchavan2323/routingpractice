@@ -1,0 +1,83 @@
+<div class="main">
+    <div class="card">
+        <div class="card-body">
+            <div class="login" *ngIf="!isloginshow">
+                <h1>login</h1>
+<div class="input-group mb-3">
+ 
+  <input type="text" class="form-control" #Username placeholder="Username" aria-label="Username" aria-describedby="basic-addon1">
+ <div class="input-group-prepend">
+    <span class="input-group-text" id="basic-addon1">@</span>
+  </div>
+</div>
+
+<div class="input-group mb-3">
+ 
+  <input type="text" class="form-control" #password placeholder="password" aria-label="Username" aria-describedby="basic-addon1">
+ <div class="input-group-prepend">
+    <span class="input-group-text" id="basic-addon1">@</span>
+  </div>
+</div>
+
+<div class="text-right">
+    <button class="btn btn-primary" (click)="loginbtn(Username, password)">login</button>
+</div>
+
+
+            </div>
+
+            <div class="signup" *ngIf="isloginshow">
+                <h2>signup</h2>
+<div class="input-group mb-3">
+ 
+  <input type="text" class="form-control" placeholder="Username" aria-label="Username" aria-describedby="basic-addon1">
+ <div class="input-group-prepend">
+    <span class="input-group-text" id="basic-addon1">@</span>
+  </div>
+</div>
+
+
+
+<div class="input-group mb-3">
+ 
+  <input type="text" class="form-control" placeholder="password" aria-label="Username" aria-describedby="basic-addon1">
+ <div class="input-group-prepend">
+    <span class="input-group-text" id="basic-addon1">@</span>
+  </div>
+</div>
+
+
+<div class="input-group mb-3">
+ 
+  <input type="text" class="form-control" placeholder="conformpassword" aria-label="Username" aria-describedby="basic-addon1">
+ <div class="input-group-prepend">
+    <span class="input-group-text" id="basic-addon1">@</span>
+  </div>
+</div>
+
+
+
+
+
+<div class="text-right">
+    <button class="btn btn-primary">signup</button>
+</div>
+
+
+
+
+
+
+            </div>
+
+            <p *ngIf="isloginshow">
+                <a href="javascript:;" (click)="isloginshow=!isloginshow">all ready have account</a>
+            </p>
+              <p *ngIf="!isloginshow">
+                <a href="javascript:;" (click)="isloginshow=!isloginshow"> Don't have account</a>
+            </p>
+        </div>
+    </div>
+</div>
+
+

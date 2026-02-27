@@ -1,0 +1,18 @@
+<div class="row">
+    <div class="col-sm-6">
+        <ul class="list-group">
+    <li class="list-group-item"
+    [class.active]="selectedid===pass.pid"
+(click)="selectedid=pass.pid"
+[routerLink]="['/product', pass.pid]"
+     *ngFor="let pass of productInfo"
+     [queryParams]="{canedit:pass.canreturn}"
+     >
+        {{pass.pname}}
+    </li>
+</ul>
+    </div>
+    <div class="col-sm-6">
+        <router-outlet></router-outlet>
+    </div>
+</div>

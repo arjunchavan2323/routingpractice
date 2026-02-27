@@ -1,0 +1,17 @@
+
+<div *ngIf="productobject">
+<div class="form-group" >
+    <label for="pname">pname</label>
+    <input [disabled]="!canedit" type="text" class="form-control" #pname [value]="productobject.pname">
+</div>
+
+<select [disabled]="!canedit" name="" id="" #psatus [value]="productobject.pstatus">
+    <option value="inprogress">inprogress</option>
+    <option value="dicepatch">dicepatch</option>
+    <option value="deliver">deliver</option>
+</select>
+<div class="text-right">
+    <button mat-raised-button color="accent" (click)="updateproduct(pname, psatus)">Update product</button>
+</div>
+
+</div>
